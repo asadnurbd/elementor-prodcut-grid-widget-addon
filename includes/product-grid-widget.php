@@ -290,7 +290,6 @@ if ( $product && $product->is_type( 'variable' ) ) {
             $term = get_term_by( 'slug', $color_slug, 'pa_color' );
             $color_hex = get_term_meta( $term->term_id, 'term_color', true );
             $color_hex = $color_hex ?: '#ccc';
-
             echo '<span 
                 class="color-swatch" 
                 data-image="' . esc_url( $main_image_url ) . '" 
